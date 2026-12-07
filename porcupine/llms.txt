@@ -1,0 +1,6 @@
+# Porcupine Cloud for agents
+
+> The current agent guide is at https://getporcupine.eu/llms.txt.
+
+- [Cloud documentation](https://getporcupine.eu/docs/)
+- [Agent setup guide](https://getporcupine.eu/docs/connect-tools/)
